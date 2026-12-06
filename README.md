@@ -75,6 +75,8 @@ The project was carried out as coursework for the Digital CMOS Design Laboratory
 
 The aim has been to capture in a single document the work done and the experience gained, so that anyone can reproduce the complete project step by step.
 
+Developing it, including running the flow on the tools, debugging, the documentation and the GitHub repository, took about 20 hours. Reproducing it by following the guide takes about 7.5–10 hours; the guide gives the estimated time for each stage.
+
 ## Authorship and origin of the material
 
 All the content is the author's own work: the design, the code, running the flow, the results, the screenshots, the figures and the writing. From the course, only the proposal of designing a timer and the workflow learned have been taken; no text, figure, screenshot or code from the course material has been reused. The guide was written by running the complete flow step by step and solving by trial and error the problems that came up.

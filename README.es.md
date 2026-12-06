@@ -73,6 +73,8 @@ El proyecto se realizó como trabajo de la asignatura Laboratorio de Diseño CMO
 
 El objetivo ha sido plasmar en un solo documento el trabajo realizado y la experiencia adquirida, para que cualquier persona pueda reproducir el proyecto completo paso a paso.
 
+Desarrollarlo, incluida la ejecución del flujo en las herramientas, la depuración, la documentación y el repositorio de GitHub, llevó unas 20 horas. Reproducirlo siguiendo la guía lleva unas 7,5–10 horas; la guía indica el tiempo estimado de cada etapa.
+
 ## Autoría y origen del material
 
 Todo el contenido es obra del autor: el diseño, el código, la ejecución del flujo, los resultados, las capturas, las figuras y la redacción. De la asignatura solo se ha tomado la propuesta de diseñar un temporizador y el flujo de trabajo aprendido; no se ha reutilizado texto, figuras, capturas ni código del material de la asignatura. La guía se escribió ejecutando el flujo completo paso a paso y resolviendo por prueba y error los problemas que surgieron.
