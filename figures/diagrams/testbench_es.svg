@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" font-family="Inter" font-size="13">
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="9" refY="5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<rect width="900" height="330" fill="#fff"/>
+<rect x="10" y="10" width="880" height="310" rx="12" fill="#F7F7F7" stroke="#777" stroke-width="2"/>
+<text x="30" y="38" font-weight="bold" font-size="15">module test</text><text x="140" y="38" font-size="12" fill="#555">(Test_Temporizador.v · sin puertos: es el "banco de pruebas" completo)</text>
+<rect x="40" y="60" width="210" height="70" rx="8" fill="#F7EFEF" stroke="#7A0C0C" stroke-width="2"/>
+<text x="145" y="85" text-anchor="middle" font-weight="bold">Generador de reloj</text><text x="145" y="105" text-anchor="middle" font-family="DejaVu Sans Mono" font-size="11">always #1 clk = ~clk;</text><text x="145" y="121" text-anchor="middle" font-size="11">2 ms → 500 Hz</text>
+<rect x="40" y="150" width="210" height="150" rx="8" fill="#FDF1E4" stroke="#9A4F0C" stroke-width="2"/>
+<text x="145" y="175" text-anchor="middle" font-weight="bold">Estímulos</text><text x="145" y="195" text-anchor="middle" font-family="DejaVu Sans Mono" font-size="11">initial begin ... end</text>
+<text x="55" y="220" font-size="11">• reset desde t = 0</text><text x="55" y="238" font-size="11">• 20 × pulsa(1)  (PROG)</text><text x="55" y="256" font-size="11">• pulsa(2)  START / pausa</text><text x="55" y="274" font-size="11">• comprobaciones (if)</text><text x="55" y="292" font-size="11">• $finish</text>
+<rect x="360" y="110" width="200" height="130" rx="8" fill="#fff" stroke="#1E5E22" stroke-width="3"/>
+<text x="460" y="140" text-anchor="middle" font-weight="bold">DUT</text><text x="460" y="160" text-anchor="middle" font-family="DejaVu Sans Mono" font-size="12">temporizador dut</text><text x="460" y="180" text-anchor="middle" font-size="11">(diseño bajo prueba)</text><text x="460" y="215" text-anchor="middle" font-size="11" fill="#555">Temporizador.v</text>
+<rect x="650" y="60" width="210" height="110" rx="8" fill="#EAF5EA" stroke="#1E5E22" stroke-width="2"/>
+<text x="755" y="85" text-anchor="middle" font-weight="bold">Observación (texto)</text><text x="755" y="105" text-anchor="middle" font-family="DejaVu Sans Mono" font-size="11">$monitor  $display</text><text x="755" y="125" text-anchor="middle" font-size="11">seg2hex(): 7 seg → dígito</text><text x="755" y="145" text-anchor="middle" font-size="11">errores = 0 ?</text>
+<rect x="650" y="190" width="210" height="80" rx="8" fill="#EAF5EA" stroke="#1E5E22" stroke-width="2"/>
+<text x="755" y="215" text-anchor="middle" font-weight="bold">Formas de onda</text><text x="755" y="235" text-anchor="middle" font-family="DejaVu Sans Mono" font-size="11">$dumpfile / $dumpvars</text><text x="755" y="255" text-anchor="middle" font-size="11">test.vcd → GTKWave</text>
+<g stroke="#333" stroke-width="2" fill="none" marker-end="url(#a)">
+<path d="M250,95 L320,95 L320,140 L358,140"/>
+<path d="M250,225 L320,225 L320,200 L358,200"/>
+<path d="M560,150 L610,150 L610,115 L648,115"/>
+<path d="M560,200 L610,200 L610,230 L648,230"/>
+</g>
+<text x="268" y="88" font-family="DejaVu Sans Mono" font-size="11">clk</text>
+<text x="262" y="218" font-family="DejaVu Sans Mono" font-size="11">key[2:0]</text>
+<text x="566" y="143" font-family="DejaVu Sans Mono" font-size="11">led</text>
+<text x="566" y="215" font-family="DejaVu Sans Mono" font-size="11">hex0/1</text>
+</svg>

@@ -1,0 +1,18 @@
+Countdown timer: complete RTL-to-GDS example
+Copyright 2026 Javier Sanchis Muñoz <javio@javio.org>
+https://github.com/ikn00s/rtl-to-gds-complete-example
+
+This product includes source code (Verilog RTL, testbenches, SDC constraints,
+and Genus/Innovus scripts) licensed under the Apache License, Version 2.0.
+See the LICENSE file.
+
+The documentation (docs/) and figures (figures/) are licensed under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+See LICENSE-docs.
+
+If you use or redistribute this work, please keep this NOTICE file and cite
+the author as described in CITATION.cff.
+
+Genus, Xcelium, SimVision, Innovus, Voltus and Virtuoso are trademarks of
+Cadence Design Systems, Inc. No Cadence software, PDK, cell library (LEF,
+Liberty, GDS) or other third-party material is included in this repository.

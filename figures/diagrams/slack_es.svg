@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" font-family="Inter" font-size="13">
+<defs>
+<marker id="a" markerWidth="7" markerHeight="7" refX="9" refY="5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+<marker id="b" markerWidth="7" markerHeight="7" refX="1" refY="5" viewBox="0 0 10 10" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#333"/></marker>
+</defs>
+<rect width="960" height="430" fill="#fff"/>
+<!-- x: t=0 at 150, T at 790 (160 px/ns) -->
+<text x="20" y="64" font-weight="bold">clk</text>
+<polyline points="80,80 150,80 150,40 470,40 470,80 790,80 790,40 900,40" fill="none" stroke="#7A0C0C" stroke-width="2.5"/>
+<line x1="150" y1="30" x2="150" y2="400" stroke="#999" stroke-dasharray="4 4"/>
+<line x1="790" y1="30" x2="790" y2="400" stroke="#999" stroke-dasharray="4 4"/>
+<text x="150" y="22" text-anchor="middle" font-size="12">flanco que lanza (t = 0)</text>
+<text x="790" y="22" text-anchor="middle" font-size="12">flanco que captura (t = T = 4 ns)</text>
+<!-- reg2reg -->
+<text x="20" y="135" font-weight="bold" fill="#7A0C0C">registro → registro</text>
+<rect x="150" y="145" width="50" height="26" fill="#E8B4AE"/><text x="175" y="163" text-anchor="middle" font-size="11">clk→Q</text>
+<rect x="200" y="145" width="330" height="26" fill="#FFCC80"/><text x="365" y="163" text-anchor="middle" font-size="12">lógica combinacional (camino de datos)</text>
+<rect x="740" y="145" width="48" height="26" fill="#EF9A9A"/><text x="764" y="163" text-anchor="middle" font-size="11">setup</text>
+<rect x="530" y="145" width="210" height="26" fill="#C8E6C9" stroke="#2E7D32" stroke-dasharray="4 3"/><text x="635" y="163" text-anchor="middle" font-weight="bold" fill="#1E5E22">SLACK</text>
+<text x="530" y="190" text-anchor="middle" font-size="11">llegada (arrival)</text>
+<text x="740" y="190" text-anchor="middle" font-size="11">requerido (required)</text>
+<!-- input -->
+<text x="20" y="235" font-weight="bold" fill="#9A4F0C">entrada → registro</text>
+<rect x="150" y="245" width="160" height="26" fill="#E0E0E0"/><text x="230" y="263" text-anchor="middle" font-size="11">input delay (1 ns, externo)</text>
+<rect x="310" y="245" width="200" height="26" fill="#FFCC80"/><text x="410" y="263" text-anchor="middle" font-size="12">lógica interna</text>
+<rect x="740" y="245" width="48" height="26" fill="#EF9A9A"/><text x="764" y="263" text-anchor="middle" font-size="11">setup</text>
+<rect x="510" y="245" width="230" height="26" fill="#C8E6C9" stroke="#2E7D32" stroke-dasharray="4 3"/><text x="625" y="263" text-anchor="middle" font-weight="bold" fill="#1E5E22">SLACK</text>
+<!-- output -->
+<text x="20" y="320" font-weight="bold" fill="#1E5E22">registro → salida</text>
+<rect x="150" y="330" width="50" height="26" fill="#E8B4AE"/><text x="175" y="348" text-anchor="middle" font-size="11">clk→Q</text>
+<rect x="200" y="330" width="30" height="26" fill="#FFCC80"/>
+<rect x="630" y="330" width="160" height="26" fill="#E0E0E0"/><text x="710" y="348" text-anchor="middle" font-size="11">output delay (1 ns, externo)</text>
+<rect x="230" y="330" width="400" height="26" fill="#C8E6C9" stroke="#2E7D32" stroke-dasharray="4 3"/><text x="430" y="348" text-anchor="middle" font-weight="bold" fill="#1E5E22">SLACK (salidas registradas: muy grande)</text>
+<text x="150" y="378" font-size="11">retraso de la salida respecto del reloj = clk→Q (+ buffer)</text>
+<text x="20" y="418" font-size="12">Slack = tiempo requerido − tiempo de llegada.  Slack ≥ 0 → se cumple.   f<tspan baseline-shift="sub" font-size="9">máx</tspan> ≈ 1 / (T − WNS)</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" font-family="Inter" font-size="14">
+<defs><marker id="a" markerWidth="6" markerHeight="6" markerUnits="strokeWidth" viewBox="0 0 10 10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<rect width="1000" height="430" fill="#fff"/>
+<!-- parte labels -->
+<rect x="10" y="10" width="310" height="410" rx="10" fill="#F7EFEF" stroke="#E2B5B0"/>
+<rect x="335" y="10" width="310" height="410" rx="10" fill="#FDF1E4" stroke="#E5B98A"/>
+<rect x="660" y="10" width="330" height="410" rx="10" fill="#EAF5EA" stroke="#9CC79E"/>
+<text x="165" y="48" text-anchor="middle" font-weight="bold" fill="#7A0C0C" font-size="16">PARTE 1 · Diseño RTL</text>
+<text x="490" y="48" text-anchor="middle" font-weight="bold" fill="#9A4F0C" font-size="16">PARTE 2 · Síntesis</text>
+<text x="825" y="48" text-anchor="middle" font-weight="bold" fill="#1E5E22" font-size="16">PARTE 3 · Implementación</text>
+<g stroke="#555" stroke-width="2" fill="none" marker-end="url(#a)">
+<line x1="165" y1="128" x2="165" y2="168"/><line x1="165" y1="238" x2="165" y2="278"/>
+<path d="M265,313 C320,313 320,100 386,100"/>
+<line x1="490" y1="128" x2="490" y2="168"/><line x1="490" y1="238" x2="490" y2="278"/>
+<path d="M590,203 C650,203 650,100 721,100"/>
+<line x1="825" y1="128" x2="825" y2="150"/><line x1="825" y1="196" x2="825" y2="214"/><line x1="825" y1="260" x2="825" y2="278"/><line x1="825" y1="324" x2="825" y2="342"/>
+</g>
+<g font-size="13">
+<rect x="65" y="75" width="200" height="53" rx="8" fill="#fff" stroke="#7A0C0C" stroke-width="2"/>
+<text x="165" y="98" text-anchor="middle" font-weight="bold">Descripción RTL</text><text x="165" y="116" text-anchor="middle" font-family="DejaVu Sans Mono" font-size="12">Temporizador.v</text>
+<rect x="65" y="170" width="200" height="68" rx="8" fill="#fff" stroke="#7A0C0C" stroke-width="2"/>
+<text x="165" y="193" text-anchor="middle" font-weight="bold">Testbench</text><text x="165" y="211" text-anchor="middle" font-family="DejaVu Sans Mono" font-size="12">Test_Temporizador.v</text>
+<rect x="65" y="280" width="200" height="68" rx="8" fill="#fff" stroke="#7A0C0C" stroke-width="2"/>
+<text x="165" y="303" text-anchor="middle" font-weight="bold">Simulación funcional</text><text x="165" y="321" text-anchor="middle" font-size="12">HDLsim · Icarus · Xcelium</text><text x="165" y="338" text-anchor="middle" font-size="12">GTKWave · SimVision</text>
+<rect x="390" y="75" width="200" height="53" rx="8" fill="#fff" stroke="#9A4F0C" stroke-width="2"/>
+<text x="490" y="98" text-anchor="middle" font-weight="bold">Restricciones</text><text x="490" y="116" text-anchor="middle" font-family="DejaVu Sans Mono" font-size="12">constraints.sdc</text>
+<rect x="390" y="170" width="200" height="68" rx="8" fill="#fff" stroke="#9A4F0C" stroke-width="2"/>
+<text x="490" y="193" text-anchor="middle" font-weight="bold">Síntesis lógica</text><text x="490" y="211" text-anchor="middle" font-size="12">Genus</text><text x="490" y="228" text-anchor="middle" font-size="12">netlist · SDC · SDF · informes</text>
+<rect x="390" y="280" width="200" height="68" rx="8" fill="#fff" stroke="#9A4F0C" stroke-width="2"/>
+<text x="490" y="303" text-anchor="middle" font-weight="bold">Simulación de puertas</text><text x="490" y="321" text-anchor="middle" font-size="12">Xcelium + delays.sdf</text>
+<rect x="725" y="75" width="200" height="53" rx="8" fill="#fff" stroke="#1E5E22" stroke-width="2"/>
+<text x="825" y="98" text-anchor="middle" font-weight="bold">Importar diseño</text><text x="825" y="116" text-anchor="middle" font-size="12">Innovus · vista MMMC</text>
+<rect x="725" y="152" width="200" height="44" rx="8" fill="#fff" stroke="#1E5E22" stroke-width="2"/>
+<text x="825" y="171" text-anchor="middle" font-weight="bold">Floorplan · pines</text><text x="825" y="188" text-anchor="middle" font-size="12">alimentación</text>
+<rect x="725" y="216" width="200" height="44" rx="8" fill="#fff" stroke="#1E5E22" stroke-width="2"/>
+<text x="825" y="235" text-anchor="middle" font-weight="bold">Emplazado · CTS</text><text x="825" y="252" text-anchor="middle" font-size="12">place_opt · ccopt</text>
+<rect x="725" y="280" width="200" height="44" rx="8" fill="#fff" stroke="#1E5E22" stroke-width="2"/>
+<text x="825" y="299" text-anchor="middle" font-weight="bold">Rutado · relleno</text><text x="825" y="316" text-anchor="middle" font-size="12">NanoRoute · fillers</text>
+<rect x="725" y="344" width="200" height="60" rx="8" fill="#fff" stroke="#1E5E22" stroke-width="2"/>
+<text x="825" y="364" text-anchor="middle" font-weight="bold">Análisis y salida</text><text x="825" y="381" text-anchor="middle" font-size="12">timing · DRC · IR drop</text><text x="825" y="397" text-anchor="middle" font-size="12">GDSII · celda OA</text>
+</g>
+</svg>

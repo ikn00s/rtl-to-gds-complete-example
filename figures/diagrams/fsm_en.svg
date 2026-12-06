@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" font-family="Inter" font-size="13">
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="9" refY="5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<rect width="900" height="470" fill="#fff"/>
+<!-- reset arrow -->
+<line x1="30" y1="265" x2="83" y2="265" stroke="#C62828" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="20" y="245" fill="#C62828" font-weight="bold">key[0]=0</text>
+<text x="20" y="345" fill="#C62828" font-size="11">asynchronous reset</text><text x="20" y="359" fill="#C62828" font-size="11">(from any</text><text x="20" y="373" fill="#C62828" font-size="11">state)</text>
+<g stroke="#333" stroke-width="2" fill="none" marker-end="url(#a)">
+<line x1="210" y1="265" x2="362" y2="265"/>
+<path d="M410,212 C395,170 395,150 410,128"/>
+<path d="M470,128 C485,150 485,170 470,212"/>
+<path d="M480,245 C560,220 620,220 688,245"/>
+<path d="M688,288 C620,315 560,315 480,288"/>
+<path d="M800,232 C870,200 870,330 800,300"/>
+<path d="M395,312 C360,390 520,390 485,312"/>
+</g>
+<g stroke-width="2.5">
+<circle cx="150" cy="265" r="60" fill="#FDECEA" stroke="#C62828"/>
+<circle cx="425" cy="265" r="60" fill="#F7EFEF" stroke="#7A0C0C"/>
+<circle cx="440" cy="85" r="58" fill="#FDF1E4" stroke="#9A4F0C"/>
+<circle cx="745" cy="265" r="60" fill="#EAF5EA" stroke="#1E5E22"/>
+</g>
+<g font-weight="bold" text-anchor="middle" font-size="12">
+<text x="150" y="262">ST_RESET</text><text x="150" y="280" font-weight="normal" font-size="11">2'b00</text>
+<text x="425" y="262">ST_PARO</text><text x="425" y="280" font-weight="normal" font-size="11">2'b01</text>
+<text x="440" y="82">ST_INCREMENTA</text><text x="440" y="100" font-weight="normal" font-size="11">2'b10</text>
+<text x="745" y="262">ST_DESCUENTA</text><text x="745" y="280" font-weight="normal" font-size="11">2'b11</text>
+</g>
+<g font-size="12">
+<text x="225" y="255">always</text><text x="225" y="290" font-size="11" fill="#555">cuenta=0, contclk=0</text>
+<text x="300" y="160">pulsa_prog</text>
+<text x="490" y="160">always</text><text x="490" y="176" font-size="11" fill="#555">cuenta = cuenta + 1</text>
+<text x="500" y="205">pulsa_start &amp;&amp; cuenta &gt; 0</text>
+<text x="500" y="340">pulsa_start || cuenta == 0</text>
+<text x="640" y="400" font-size="11" fill="#555">otherwise: contclk + 1;</text>
+<text x="640" y="415" font-size="11" fill="#555">at 499: contclk = 0,</text>
+<text x="640" y="430" font-size="11" fill="#555">cuenta = cuenta − 1 (1 s)</text>
+<text x="330" y="410" font-size="11" fill="#555">otherwise: wait,</text><text x="330" y="425" font-size="11" fill="#555">contclk = 0</text>
+</g>
+<text x="20" y="455" font-size="11" fill="#333">pulsa_prog / pulsa_start = falling edge of the button (it was 1 in the previous cycle and is 0 now).</text>
+</svg>

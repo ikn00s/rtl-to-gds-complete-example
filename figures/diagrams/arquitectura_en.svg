@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" font-family="Inter" font-size="13">
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="9" refY="5" viewBox="0 0 10 10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<rect width="960" height="430" fill="#fff"/>
+<text x="480" y="24" text-anchor="middle" font-weight="bold" font-size="15" fill="#7A0C0C">module temporizador</text>
+<rect x="100" y="36" width="740" height="380" rx="12" fill="none" stroke="#E2B5B0" stroke-dasharray="6 4" stroke-width="2"/>
+<!-- block 1 -->
+<rect x="150" y="90" width="250" height="190" rx="10" fill="#F7EFEF" stroke="#7A0C0C" stroke-width="2.5"/>
+<text x="275" y="116" text-anchor="middle" font-weight="bold" fill="#7A0C0C">1) STATE block</text>
+<text x="275" y="134" text-anchor="middle" font-family="DejaVu Sans Mono" font-size="11">always @(posedge clk,</text>
+<text x="275" y="148" text-anchor="middle" font-family="DejaVu Sans Mono" font-size="11">negedge reset)</text>
+<text x="166" y="174" font-size="12">• case (estado_actual):</text>
+<text x="178" y="192" font-size="12">transitions only</text>
+<g font-family="DejaVu Sans Mono" font-size="11"><rect x="200" y="210" width="150" height="24" fill="#fff" stroke="#7A0C0C"/><text x="275" y="226" text-anchor="middle">estado_actual</text></g>
+<text x="275" y="262" text-anchor="middle" font-size="11" fill="#555">control unit</text>
+<!-- block 2 -->
+<rect x="520" y="70" width="290" height="270" rx="10" fill="#EAF5EA" stroke="#1E5E22" stroke-width="2.5"/>
+<text x="665" y="96" text-anchor="middle" font-weight="bold" fill="#1E5E22">2) DATA AND OUTPUT block</text>
+<text x="665" y="114" text-anchor="middle" font-family="DejaVu Sans Mono" font-size="11">always @(posedge clk, negedge reset)</text>
+<text x="535" y="140" font-size="12">• case (estado_actual): initialise,</text>
+<text x="547" y="158" font-size="12">increment, count down (cuenta, contclk)</text>
+<text x="535" y="176" font-size="12">• button sampling (prog/start_ant)</text>
+<text x="535" y="194" font-size="12">• outputs: led, dec7seg(cuenta)</text>
+<g font-family="DejaVu Sans Mono" font-size="11">
+<rect x="535" y="208" width="125" height="22" fill="#fff" stroke="#1E5E22"/><text x="597" y="223" text-anchor="middle">cuenta</text>
+<rect x="670" y="208" width="125" height="22" fill="#fff" stroke="#1E5E22"/><text x="732" y="223" text-anchor="middle">contclk</text>
+<rect x="535" y="236" width="260" height="22" fill="#fff" stroke="#1E5E22"/><text x="665" y="251" text-anchor="middle">prog_ant · start_ant</text>
+<rect x="535" y="264" width="260" height="22" fill="#fff" stroke="#1E5E22"/><text x="665" y="279" text-anchor="middle">led_r · hex0_r · hex1_r</text>
+</g>
+<text x="665" y="320" text-anchor="middle" font-size="11" fill="#555">data path and registered outputs</text>
+<!-- arrows -->
+<g stroke="#333" stroke-width="2" fill="none" marker-end="url(#a)">
+<path d="M30,180 L120,180 L120,160 L148,160"/>
+<path d="M120,180 L120,365 L480,365 L480,300 L518,300"/>
+<line x1="400" y1="200" x2="518" y2="200"/>
+<path d="M518,250 L440,250 L440,240 L402,240"/>
+<line x1="810" y1="275" x2="935" y2="275"/>
+<path d="M30,56 L300,56 L300,88"/>
+<path d="M300,56 L700,56 L700,68"/>
+<path d="M30,395 L760,395 L760,342"/>
+<path d="M240,395 L240,282"/>
+</g>
+<text x="20" y="172" font-family="DejaVu Sans Mono" font-size="12">key[2:1]</text>
+<text x="20" y="50" font-family="DejaVu Sans Mono" font-size="12">key[0] = reset (asynchronous, to both blocks)</text>
+<text x="20" y="388" font-family="DejaVu Sans Mono" font-size="12">clk</text>
+<text x="420" y="192" font-family="DejaVu Sans Mono" font-size="11">estado_actual</text>
+<text x="408" y="268" font-size="11">cuenta, pulsa_prog,</text>
+<text x="408" y="282" font-size="11">pulsa_start</text>
+<text x="818" y="265" font-family="DejaVu Sans Mono" font-size="12">led, hex0, hex1</text>
+<text x="818" y="295" font-size="11" fill="#555">registered outputs</text>
+</svg>

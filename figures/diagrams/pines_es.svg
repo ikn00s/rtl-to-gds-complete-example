@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="640" font-family="Inter" font-size="12">
+<rect width="760" height="640" fill="#fff"/>
+<rect x="150" y="90.0" width="398.0" height="378.1" fill="#F2F2F2" stroke="#333" stroke-width="2"/>
+<rect x="175.0" y="115.0" width="348.0" height="328.1" fill="#fff" stroke="#E2B5B0" stroke-dasharray="5 4"/>
+<text x="349.0" y="283.05" text-anchor="middle" fill="#7A0C0C" font-weight="bold" font-size="14">core (celdas estándar)</text>
+<text x="349.0" y="303.05" text-anchor="middle" fill="#555">die 39,8 × 37,81 µm</text>
+<g fill="#E07A1F">
+<rect x="150" y="386.1" width="8" height="4"/><text x="142" y="392.1" text-anchor="end" fill="#333" font-family="DejaVu Sans Mono" font-size="11">clk</text>
+<rect x="150" y="346.1" width="8" height="4"/><text x="142" y="352.1" text-anchor="end" fill="#333" font-family="DejaVu Sans Mono" font-size="11">key[0]</text>
+<rect x="150" y="306.1" width="8" height="4"/><text x="142" y="312.1" text-anchor="end" fill="#333" font-family="DejaVu Sans Mono" font-size="11">key[1]</text>
+<rect x="150" y="266.1" width="8" height="4"/><text x="142" y="272.1" text-anchor="end" fill="#333" font-family="DejaVu Sans Mono" font-size="11">key[2]</text>
+<rect x="228" y="90.0" width="4" height="8"/><text x="234" y="82.0" transform="rotate(-60 234 82.0)" fill="#333" font-family="DejaVu Sans Mono" font-size="11">hex1[0]</text>
+<rect x="268" y="90.0" width="4" height="8"/><text x="274" y="82.0" transform="rotate(-60 274 82.0)" fill="#333" font-family="DejaVu Sans Mono" font-size="11">hex1[1]</text>
+<rect x="308" y="90.0" width="4" height="8"/><text x="314" y="82.0" transform="rotate(-60 314 82.0)" fill="#333" font-family="DejaVu Sans Mono" font-size="11">hex1[2]</text>
+<rect x="348" y="90.0" width="4" height="8"/><text x="354" y="82.0" transform="rotate(-60 354 82.0)" fill="#333" font-family="DejaVu Sans Mono" font-size="11">hex1[3]</text>
+<rect x="388" y="90.0" width="4" height="8"/><text x="394" y="82.0" transform="rotate(-60 394 82.0)" fill="#333" font-family="DejaVu Sans Mono" font-size="11">hex1[4]</text>
+<rect x="428" y="90.0" width="4" height="8"/><text x="434" y="82.0" transform="rotate(-60 434 82.0)" fill="#333" font-family="DejaVu Sans Mono" font-size="11">hex1[5]</text>
+<rect x="468" y="90.0" width="4" height="8"/><text x="474" y="82.0" transform="rotate(-60 474 82.0)" fill="#333" font-family="DejaVu Sans Mono" font-size="11">hex1[6]</text>
+<rect x="540.0" y="386.1" width="8" height="4"/><text x="556.0" y="392.1" fill="#333" font-family="DejaVu Sans Mono" font-size="11">led[0]</text>
+<rect x="540.0" y="346.1" width="8" height="4"/><text x="556.0" y="352.1" fill="#333" font-family="DejaVu Sans Mono" font-size="11">led[1]</text>
+<rect x="228" y="460.1" width="4" height="8"/><text x="226" y="480.1" transform="rotate(60 226 480.1)" fill="#333" font-family="DejaVu Sans Mono" font-size="11">hex0[0]</text>
+<rect x="268" y="460.1" width="4" height="8"/><text x="266" y="480.1" transform="rotate(60 266 480.1)" fill="#333" font-family="DejaVu Sans Mono" font-size="11">hex0[1]</text>
+<rect x="308" y="460.1" width="4" height="8"/><text x="306" y="480.1" transform="rotate(60 306 480.1)" fill="#333" font-family="DejaVu Sans Mono" font-size="11">hex0[2]</text>
+<rect x="348" y="460.1" width="4" height="8"/><text x="346" y="480.1" transform="rotate(60 346 480.1)" fill="#333" font-family="DejaVu Sans Mono" font-size="11">hex0[3]</text>
+<rect x="388" y="460.1" width="4" height="8"/><text x="386" y="480.1" transform="rotate(60 386 480.1)" fill="#333" font-family="DejaVu Sans Mono" font-size="11">hex0[4]</text>
+<rect x="428" y="460.1" width="4" height="8"/><text x="426" y="480.1" transform="rotate(60 426 480.1)" fill="#333" font-family="DejaVu Sans Mono" font-size="11">hex0[5]</text>
+<rect x="468" y="460.1" width="4" height="8"/><text x="466" y="480.1" transform="rotate(60 466 480.1)" fill="#333" font-family="DejaVu Sans Mono" font-size="11">hex0[6]</text>
+</g>
+<circle cx="150" cy="468.1" r="4" fill="#7A0C0C"/><text x="144" y="486.1" text-anchor="end" fill="#7A0C0C" font-size="11">(0, 0)</text>
+<g stroke="#7A0C0C" stroke-width="1" fill="none"><line x1="150" y1="528.1" x2="230" y2="528.1"/><line x1="230" y1="522.1" x2="230" y2="534.1"/></g>
+<text x="190" y="544.1" text-anchor="middle" fill="#7A0C0C" font-size="11">offset 8</text>
+<g stroke="#7A0C0C" stroke-width="1"><line x1="618.0" y1="468.1" x2="618.0" y2="388.1"/><line x1="612.0" y1="388.1" x2="624.0" y2="388.1"/></g>
+<text x="626.0" y="432.1" fill="#7A0C0C" font-size="11">offset 8</text>
+<text x="380" y="600" text-anchor="middle" fill="#333">offset: coordenada del primer pin medida desde la esquina inferior izquierda del die · space = 4 µm entre pines</text>
+<text x="380" y="620" text-anchor="middle" fill="#777">x en los lados superior e inferior · y en los lados izquierdo y derecho (escala 10 px/µm)</text>
+</svg>
